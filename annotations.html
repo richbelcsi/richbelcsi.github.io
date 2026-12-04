@@ -365,11 +365,11 @@
                         </p>
                         <p class="abstract-summary">
                             <strong>Abstract Summary:</strong>
-                            This study examines whether incentives and penalties can improve participation and traffic outcomes in a travel reservation system. An agent-based model represents travelers with different values of time and travel choices, while a multiobjective optimization approach considers the interests of both travelers and system managers. Experiments on an extended Sioux Falls network evaluate changes in reservation participation, travel costs, revenue, and traffic conditions. The proposed mechanisms increase participation and revenue while reducing travel costs and improving average traffic speed in the tested scenarios, showing how traveler responses influence the effectiveness of reservation policies.
+                            Chen and colleagues examine how incentives and penalties affect participation in a travel reservation system. Their agent-based model represents travelers with different values of time, while the optimization considers the interests of both travelers and the system manager. In experiments on an extended Sioux Falls network, average speed was 31.83 km/h without reservations, 34.22 km/h with reservations alone, and 33.96 km/h when incentives and penalties were added.
                         </p>
                         <p class="brief-comments">
                             <strong>Comments:</strong>
-                            Chen and colleagues model a travel reservation system in which incentives and penalties encourage travelers to adjust departure times and transport modes. Their Sioux Falls experiments represent differences in travelers’ values of time and report improved traffic performance and lower travel costs when these mechanisms are introduced. The paper broadens our survey by examining how congestion can be reduced through changes in demand before vehicles enter crowded roads. Because the evidence comes from simulated choices, the reported benefits depend on whether actual travelers would participate and respond to incentives as the model assumes.
+                            The reservation system addresses congestion before a trip begins by encouraging travelers to change when they depart or which mode they use. Compared with reservations alone, adding incentives and penalties increased participation and lowered traveler costs, but average network speed fell slightly. This distinction matters for congestion management: the policy that attracted more participants was not the one that produced the highest average speed. Whether similar benefits would occur in practice depends on how actual travelers respond to the incentives.
                         </p>
                         <p>
                             <a href="review.html#review-chen">
@@ -602,7 +602,7 @@
                         </p>
                         <p class="brief-comments">
                             <strong>Comments:</strong>
-                            Kieu and colleagues introduce DEv-CF, a car-following model that updates vehicle dynamics at relevant events rather than at every fixed time step. Implemented in fwkDEVS, it runs about 2.9 times faster than SUMO in the reported large-scale tests, but simplifies acceleration and deceleration and is evaluated on a single-road setting. The paper supports our survey by explaining how computational savings can be balanced against the detail needed to represent vehicle interactions underlying congestion. Its DEVS structure also provides a useful reference for a future DEVSJAVA implementation, although agreement with SUMO does not by itself validate the model against observed traffic.
+                            Kieu and colleagues introduce DEv-CF, a car-following model that updates vehicle dynamics at relevant events rather than at every fixed time step. Implemented in fwkDEVS, it runs about 2.9 times faster than SUMO in the reported large-scale tests, but simplifies acceleration and deceleration and is evaluated on a single-road setting. The paper supports our survey by explaining how computational savings can be balanced against the detail needed to represent vehicle interactions underlying congestion. Agreement with SUMO shows how the two simulators compare on the tested road; it does not establish that either reproduces observed traffic.
                         </p>
                         <p>
                             <a href="review.html#review-kieu">

@@ -646,11 +646,10 @@
                             investigations of how travelers respond to
                             changes in capacity or route guidance, but the
                             reported results do not establish a universally
-                            effective congestion strategy. Its separation
-                            of route planning, road simulation, and
-                            behavioral feedback also offers a useful
-                            conceptual reference for future DEVSJAVA work,
-                            although DEVSJAVA is not used in the paper.
+                            effective congestion strategy. Separating route 
+                            planning from road movement lets the authors 
+                            identify when the agents adapt: after a completed 
+                            journey, using the travel times they experienced.
                         </p>
                     </div>
 
@@ -1591,14 +1590,10 @@
                             changing local demands justify departing from a
                             shared plan, provided the agents can learn quickly
                             enough to respond. Together with Raney’s study,
-                            it also establishes an important distinction for
-                            our classification: congestion can be influenced
-                            through travelers adapting their routes or through
-                            controllers adapting how road capacity is allocated.
-                            For the future DEVSJAVA work, the intersection agents,
-                            detector inputs, and signal-plan changes offer a
-                            conceptual basis for interacting components, although
-                            the paper does not implement its approach in DEVSJAVA.
+                            this result illustrates a distinction in our classification:
+                            travelers can change congestion by choosing different routes,
+                            while signal controllers can change it by reallocating
+                            green time among competing movements.
                         </p>
                     </div>
 
@@ -4005,10 +4000,7 @@
                             independent validation against observed traffic or a
                             demonstrated congestion-reduction policy. Intersections,
                             lane changes, and network routing would require further
-                            development and testing. Its Generator–Road–Transducer
-                            organization is also a useful conceptual reference for
-                            DEVSJAVA, although the implementation reported here
-                            uses fwkDEVS.
+                            development and testing.
                         </p>
                     </div>
 
@@ -4512,10 +4504,12 @@
                                 <tr>
                                     <th scope="row">Key configuration</th>
                                     <td>
-                                        6,617 route dimensions, 120 candidates
-                                        per generation, 100 generations for
-                                        three hours, and 50 for the full day;
-                                        additional rerouting settings tested separately
+                                        The optimization used 6,617 route dimensions and 120 candidates per
+                                        generation. It ran for 100 generations for the three-hour morning
+                                        period and 50 generations for the full day. A separate 24-hour run
+                                        changed three settings together: the rerouting probability was set
+                                        to 0.2, the simulation step length to 0.25 seconds, and the maximum
+                                        departure delay to 100 seconds.
                                     </td>
                                 </tr>
                                 <tr>
@@ -5291,13 +5285,11 @@
                         </p>
 
                         <p>
-                            For a future DEVSJAVA implementation, these findings
-                            support separating demand generation, road movement,
-                            traveler decisions, controllers, and measurement
-                            components, with explicit feedback between them.
-                            This provides an organized basis for experimentation
-                            without assuming that modular implementation alone
-                            guarantees realistic traffic.
+                            The remaining question is how well a policy works beyond the
+                            conditions used to develop it. The <a href="paper.html">final
+                            survey paper</a> compares the evidence for transfer across networks,
+                            performance in mixed traffic, and agreement with independent
+                            observations.
                         </p>
                     </section>
                 </div>

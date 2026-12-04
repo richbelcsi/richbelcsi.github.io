@@ -12,8 +12,6 @@ New York City serves as the motivating case study. Research from other locations
 
 The guiding question is how these models evaluate congestion-management strategies while balancing behavioral realism, computational efficiency, and agreement with observed traffic data.
 
-DEVSJAVA is considered as a possible platform for future model implementation. This repository currently contains the survey website, not a traffic simulator.
-
 ## Current Progress
 
 - Collected 60 publications with links to publication records or available full text.
@@ -21,12 +19,10 @@ DEVSJAVA is considered as a possible platform for future model implementation. T
 - Selected 20 papers for thorough reading: 4 foundational papers, 8 journal papers, 6 conference papers, and 2 technical reports.
 - Added paraphrased abstract summaries for the 20-paper shortlist.
 - Completed detailed reviews and classifications for all 20 shortlisted papers, including a comparison table and cross-paper findings.
-- Completed the class presentation and made the 40-slide submission deck available in PDF and PowerPoint formats.
-- Drafted Sections 1–3: Introduction, Technical Background and Related Work, and Review Methodology and Classification Criteria. Section 4 will compare representative models and findings across the five research categories.
-
-The final paper will reference all 60 publications in relevant discussions, with detailed technical comparisons centered on the 20-paper shortlist.
-
-Following presentation feedback, the manuscript will place greater emphasis on specific models, agent behavior, decision mechanisms, parameter settings, computational methods, and figures explaining model structure and results.
+- Presented the 40-slide survey, including a closer examination of one representative paper from each of the five research categories. The submission slides are available in PDF and PowerPoint formats.
+- Published the [final survey paper](https://richbelcsi.github.io/paper.html).
+It cites all 60 publications and compares 20 shortlisted studies in detail
+across five research categories. The paper includes four figures and two tables.
 
 ## Website Features
 
@@ -44,10 +40,9 @@ Following presentation feedback, the manuscript will place greater emphasis on s
 - A Copy link button beside each annotation and detailed-review heading.
 - A note at the end of each detailed review linking to the cross-paper findings that discuss it.
 - A floating Top link on the annotations and detailed-review pages for smaller screens.
-- Section-by-section progress on the final-paper page.
 - A custom page for addresses that do not exist.
 - A presentation page with an embedded PDF preview and PDF and PowerPoint download links.
-- A final-paper page with drafting progress, planned structure, and manuscript availability.
+- A final-paper page with the abstract, seven-section outline, and manuscript availability.
 
 The presentation and final-paper pages are accessible through Project Materials. When either page is open, Project Materials is highlighted in the navigation.
 
@@ -65,13 +60,13 @@ Publication access varies by source. Abstract summaries are paraphrased rather t
 | `review.html` | Detailed reviews, classifications, comparison table, and cross-paper findings |
 | `materials.html` | Research materials, project progress, and course milestones |
 | `presentation.html` | Presentation overview, PDF preview, and submission downloads |
-| `paper.html` | Final-paper progress, planned structure, and manuscript availability |
+| `paper.html` | Abstract, manuscript outline, and PDF availability |
 | `styles.css` | Shared typography, colors, layouts, page-specific layouts, controls, responsive rules, and print styles |
 | `script.js` | Search, filtering, sorting, annotation-link handling, print controls, copy buttons, shareable filter addresses, search highlighting, keyboard shortcuts, links to cross-paper findings, and the floating Top link |
 | `logo.svg` | Website logo and browser-tab icon |
 | `404.html` | Page GitHub Pages shows for addresses that do not exist |
 | `.github/workflows/check-links.yml` | Weekly and on-update check of every internal and external link |
-| `assets/` | Presentation files and, when available, the survey-paper PDF |
+| `assets/` | Presentation files and the final survey-paper PDF |
 | `README.md` | Project overview and website maintenance instructions |
 
 All styles, including page-specific layout rules, are in `styles.css`.
@@ -103,7 +98,7 @@ The technical comparison examines:
 - Experimental scenarios, baselines, performance measures, and validation evidence
 - Findings, limitations, and relevance to congestion management
 
-The final paper will develop these comparisons using technical explanations, figures, and supporting references. The classification and analysis may be refined during drafting.
+The manuscript compares the mechanisms behind reported results, distinguishes calibration from independent validation, and identifies future directions raised in the reviewed studies.
 
 ## Course Milestones
 
@@ -117,8 +112,6 @@ The following dates are for the 2026 course schedule.
 | October 29 | Detailed comments on thoroughly read papers and a research classification scheme |
 | November 12 and November 19 | Class presentations |
 | December 10 | Final survey paper submission |
-
-Our presentation is complete. The current stage is final-paper drafting.
 
 ## Local Preview
 
@@ -167,8 +160,6 @@ Keep filenames and capitalization consistent with `presentation.html`. Both PDF 
 
 Publish the submission versions without speaker notes. Keep presenter copies separate from the public website files.
 
-The manuscript PDF is not yet available. When a draft is ready to share, add it to `assets/`, link it from `paper.html`, and update the relevant progress descriptions and dates.
-
 ## Maintaining Paper Links
 
 Keep existing paper IDs stable so that links between pages continue to work.
@@ -195,9 +186,8 @@ Reference numbers such as [45] follow the alphabetical order of the bibliography
 
 ## Maintaining the Final-Paper Page
 
-Each section in the planned structure has a status label. Change its `data-status` value and text to `not-started` (Not Started), `in-progress` (In Progress), or `drafted` (Drafted), and update the "Section progress as of" date.
-
-The manuscript block (version note, PDF buttons, preview, and a Cite This Survey line) is already written inside an HTML comment in `paper.html`. When a draft is ready, follow the steps in that comment to turn it on.
+The final manuscript is stored at `assets/CSC754_Final_Survey_Paper.pdf`.
+If the filename changes, update both PDF links and the embedded preview in `paper.html`.
 
 ## Link Checking
 
