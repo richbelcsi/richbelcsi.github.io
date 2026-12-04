@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Progress and publication information for the CSC754 urban traffic survey paper, drawing on all 60 bibliography publications.">
+    <meta name="description" content="Read the CSC754 survey on agent-based urban traffic modeling, with 60 publications and detailed comparisons of 20 studies.">
     <meta name="theme-color" content="#252525">
     <title>Final Survey Paper | CSC754 Urban Traffic Survey</title>
 
@@ -51,160 +51,106 @@
             </p>
 
             <div class="deliverable-meta">
-                <span class="status">In Progress</span>
+                <span class="status">Available</span>
                 <p class="content-updated">
                     Content Updated:
-                    <time datetime="2026-11-23">November 23, 2026</time>
+                    <time datetime="2026-12-03">December 3, 2026</time>
                 </p>
             </div>
         </section>
 
         <div class="shell deliverable-content">
-            <section aria-labelledby="paper-overview">
-                <h2 id="paper-overview">Paper Overview</h2>
+            <section id="paper-overview" aria-labelledby="paper-abstract">
+                <h2 id="paper-abstract">Abstract</h2>
 
-                <div class="deliverable-summary">
-                    <p>
-                        We have drafted the introduction, technical background, and review
-                        methodology. Section 3 explains how we selected 20 papers for detailed
-                        review and classified each by its primary research contribution.
-                        Section 4 will compare the models across the five categories: what
-                        each agent observes, how it makes decisions, how those decisions
-                        affect traffic, and what evidence supports the reported results.
-                        Figures from selected studies will illustrate these mechanisms and
-                        help explain the findings.
-                    </p>
-
-                    <p>
-                        All 60 publications in the bibliography will be referenced
-                        in relevant discussions throughout the paper. The 20 papers
-                        selected for thorough reading will provide the main detailed
-                        comparisons, while the wider literature will support the
-                        background, related work, and discussion of research trends.
-                    </p>
-
-                    <p>
-                        New York City will remain the motivating case. A possible
-                        NYC traffic model and its connection to DEVSJAVA will be
-                        discussed as future work.
-                    </p>
-                </div>
+                <p class="deliverable-summary">
+                    Agent-based traffic models help explain why a measure that
+                    relieves one bottleneck can increase delay elsewhere. This
+                    survey examines 60 publications and compares 20 in detail
+                    across five categories of primary contribution: travel behavior 
+                    and route choice, traffic control and coordination, travel-demand
+                    management, simulation frameworks and computational
+                    efficiency, and calibration and validation. We compare who
+                    makes each decision, what information the agent can observe,
+                    how traffic responds, and what evidence supports the reported
+                    result. Three findings recur. A gain in throughput need not
+                    shorten trips; a policy that benefits one group can shift
+                    costs to another; and agreement with observed counts does not
+                    establish that the model reproduces individual routes or
+                    following distances. Computational savings are most useful
+                    when the model preserves the interaction through which a policy
+                    could succeed or fail. The literature identifies open
+                    questions about how travelers adapt, whether controllers
+                    transfer between networks, and which independent observations
+                    can distinguish competing explanations of congestion.
+                </p>
             </section>
 
             <section aria-labelledby="paper-structure">
-                <h2 id="paper-structure">Planned Structure</h2>
-
-                <p class="deliverable-summary muted">
-                    Section progress as of
-                    <time datetime="2026-11-23">November 23, 2026</time>.
-                </p>
+                <h2 id="paper-structure">Manuscript Outline</h2>
 
                 <p class="deliverable-summary">
-                    <span class="section-status" data-status="not-started">Not Started</span>
-                    Abstract
+                    The paper contains seven sections, four figures, and two tables, and cites all 60 publications.
                 </p>
 
-                <!-- Status values: not-started (Not Started), in-progress (In Progress), drafted (Drafted). -->
                 <ol class="deliverable-summary section-progress">
-                    <li>
-                        <span class="section-status" data-status="drafted">Drafted</span>
-                        Introduction
-                    </li>
-                    <li>
-                        <span class="section-status" data-status="drafted">Drafted</span>
-                        Technical Background and Related Work
-                    </li>
-                    <li>
-                        <span class="section-status" data-status="drafted">Drafted</span>
-                        Review Methodology and Classification Criteria
-                    </li> 
-                    <li>
-                        <span class="section-status" data-status="not-started">Not Started</span>
-                        Major approaches and representative methods within each category,
-                        including major results that justify the classification and
-                        discussion of supporting and minor results.
-                    </li>
-                    <li>
-                        <span class="section-status" data-status="not-started">Not Started</span>
-                        Comparative findings, supporting evidence, and limitations.
-                    </li>
-                    <li>
-                        <span class="section-status" data-status="not-started">Not Started</span>
-                        Research trends, recommendations, and future work.
-                    </li>
-                    <li>
-                        <span class="section-status" data-status="not-started">Not Started</span>
-                        Conclusions and references covering all 60 bibliography publications.
-                    </li>
+                    <li>Introduction</li>
+                    <li>Technical Background and Related Work</li>
+                    <li>Review Methodology and Classification Criteria</li>
+                    <li>Traffic Models and Findings by Research Category</li>
+                    <li>Comparative Findings and Implications for Congestion Management</li>
+                    <li>Current Research Trends and Future Directions</li>
+                    <li>Conclusion</li>
                 </ol>
             </section>
 
             <section aria-labelledby="paper-availability">
                 <h2 id="paper-availability">Manuscript Availability</h2>
 
-                <p class="deliverable-summary">
-                    The manuscript is not yet available. Its abstract and PDF will
-                    be added here when a draft is ready to share. The final submission
-                    is due <time datetime="2026-12-10">December 10, 2026</time>.
-                </p>
-
-                <!--
-                    When a draft is ready to share:
-                    1. Add the PDF to assets/ and use its filename in the three places below.
-                    2. Replace the paragraph above with the abstract.
-                    3. Remove the two comment lines that open and close this block.
-                    4. Update the version note, the status label at the top of this page,
-                       the Current Progress list in README.md, and the Content Updated date.
+                <div class="deliverable-actions">
+                    <a class="utility-button" href="bibliography.html">
+                        View All 60 References
+                    </a>
+                    <a class="utility-button" href="review.html">
+                        Read the Detailed Reviews
+                    </a>
+                    <a class="utility-button" href="presentation.html">
+                        View the Presentation
+                    </a>
+                </div>
 
                 <p class="deliverable-summary">
-                    <strong>Version:</strong> Draft 1, shared
-                    <time datetime="2026-11-26">November 26, 2026</time>.
+                    The final survey paper is available below. You can read it in your
+                    browser or download a copy.
                 </p>
 
                 <div class="deliverable-actions">
-                    <a class="utility-button" href="assets/CSC754_Survey_Paper_Draft.pdf">
+                    <a class="utility-button" href="assets/CSC754_Final_Survey_Paper.pdf">
                         Open Paper (PDF)
                     </a>
-
-                    <a class="utility-button" href="assets/CSC754_Survey_Paper_Draft.pdf" download>
+                    <a class="utility-button" href="assets/CSC754_Final_Survey_Paper.pdf" download>
                         Download PDF
                     </a>
                 </div>
 
                 <p class="muted">
-                    If the preview is unavailable on your device, use the PDF link above.
+                    If the preview does not load, use the Open Paper (PDF) link above.
                 </p>
 
                 <iframe
                     class="document-preview"
-                    src="assets/CSC754_Survey_Paper_Draft.pdf"
-                    title="Urban Traffic Survey Paper PDF"
+                    src="assets/CSC754_Final_Survey_Paper.pdf"
+                    title="Agent-Based Modeling and Simulation of Urban Traffic — Final Paper"
                     loading="lazy">
                 </iframe>
 
                 <h3>Cite This Survey</h3>
-
                 <p class="deliverable-summary">
-                    Belitski, R. and Jehangir, M. 2026. Agent-Based Modeling and
-                    Simulation of Urban Traffic. CSC754 Survey Paper.
-                    https://richbelcsi.github.io/paper.html.
+                    Richard Belitski and Mohammad Jehangir. 2026.
+                    <cite>Agent-Based Modeling and Simulation of Urban Traffic</cite>.
+                    CSC754 Survey Paper.
+                    <a href="https://richbelcsi.github.io/paper.html">Survey Paper Website</a>.
                 </p>
-                -->
-
-
-                <div class="deliverable-actions">
-                    <a class="utility-button" href="bibliography.html">
-                        View All 60 References
-                    </a>
-
-                    <a class="utility-button" href="review.html">
-                        Read the Detailed Reviews
-                    </a>
-
-                    <a class="utility-button" href="presentation.html">
-                        View the Presentation
-                    </a>
-                </div>
             </section>
         </div>
     </main>
