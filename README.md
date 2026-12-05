@@ -20,8 +20,8 @@ The guiding question is how these models evaluate congestion-management strategi
 - Added paraphrased abstract summaries for the 20-paper shortlist.
 - Completed detailed reviews and classifications for all 20 shortlisted papers, including a comparison table and cross-paper findings.
 - Presented the 40-slide survey, including a closer examination of one representative paper from each of the five research categories. The submission slides are available in PDF and PowerPoint formats.
-- Published the [final survey paper](https://richbelcsi.github.io/paper.html).
-It cites all 60 publications and compares 20 shortlisted studies in detail
+- Submitted the [final survey paper](https://richbelcsi.github.io/paper.html) and [presentation slides](https://richbelcsi.github.io/presentation.html) on December 5, 2026.
+The paper cites all 60 publications and compares 20 shortlisted studies in detail
 across five research categories. The paper includes four figures and two tables.
 
 ## Website Features
